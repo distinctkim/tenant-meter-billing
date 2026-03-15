@@ -1,0 +1,2 @@
+tenant_name,phone,previous_reading,current_reading,units_consumed,unit_rate,email,address,notes
+John Doe,+254712345678,1050,1100,,15,john@example.com,Apartment A1,Water meter
